@@ -321,6 +321,13 @@ nav .fas{
         padding: 0 20px;
         font-size: 12px;
     }
+    .layer a{
+        margin-top:10px;
+        font-size:10px;
+        line-height:30px;
+        width:30px;
+        height:30px;
+    }
     #header{
         background-image: url(images/aicrop0.png);
     }
