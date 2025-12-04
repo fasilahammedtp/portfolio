@@ -317,6 +317,10 @@ nav .fas{
     .work img{
         height:auto;
     }
+    .layer{
+        padding: 0 20px;
+        font-size: 12px;
+    }
     #header{
         background-image: url(images/aicrop0.png);
     }
